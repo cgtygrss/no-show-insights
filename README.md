@@ -1,12 +1,8 @@
-<img src="docs/portfolio-cover.webp" alt="Concept illustration for No-Show Insights" width="180" align="right" />
-
 # No-Show Insights
 
 Explore the patterns behind missed medical appointments and compare classification models through a reproducible Python pipeline.
 
 **Python · pandas · scikit-learn · Matplotlib · Seaborn**
-
-<br clear="all" />
 
 ## Project Overview
 
