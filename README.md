@@ -1,6 +1,12 @@
-# No-Show Prediction Pipeline
+<img src="docs/portfolio-cover.webp" alt="Concept illustration for No-Show Insights" width="180" align="right" />
 
-This project implements a machine learning pipeline to predict whether a patient will show up for their medical appointment. It uses various classification algorithms to analyze the dataset and identify patterns associated with "no-show" appointments.
+# No-Show Insights
+
+Explore the patterns behind missed medical appointments and compare classification models through a reproducible Python pipeline.
+
+**Python · pandas · scikit-learn · Matplotlib · Seaborn**
+
+<br clear="all" />
 
 ## Project Overview
 
@@ -31,8 +37,8 @@ The pipeline is designed to be modular and robust, handling data loading, cleani
 
 1.  Clone the repository:
     ```bash
-    git clone <repository-url>
-    cd no-show-prediction
+    git clone https://github.com/cgtygrss/no-show-insights.git
+    cd no-show-insights
     ```
 
 2.  Install the required dependencies:
@@ -118,7 +124,3 @@ The dataset contains the following columns:
 *   `Handcap`
 *   `SMS_received`
 *   `No-show`
-
-## License
-
-[Choose a license, e.g., MIT]
